@@ -12,7 +12,6 @@ body {
     line-height: 1.7;
 }
 
-
 header {
     background-color: #17243a;
     padding: 25px;
@@ -25,7 +24,6 @@ header h1 {
     margin-bottom: 15px;
     letter-spacing: 2px;
 }
-
 
 nav {
     display: flex;
@@ -61,7 +59,6 @@ a:focus-visible {
     padding: 20px;
 }
 
-
 .container {
     background-color: #17243a;
     border: 1px solid #d4a84b;
@@ -82,10 +79,9 @@ a:focus-visible {
     font-size: 28px;
 }
 
-#motivaçao h2{
+#motivacao h2 {
     margin-bottom: 20px;
 }
-
 
 #sobre p + h2 {
     margin-top: 35px;
@@ -99,7 +95,6 @@ a:focus-visible {
     margin-top: 40px;
 }
 
-
 #sobre h3 {
     font-size: 17px;
     font-weight: normal;
@@ -108,13 +103,10 @@ a:focus-visible {
     line-height: 1.9;
 }
 
-
 /* Espaçamento entre parágrafos */
 p + p {
     margin-top: 1.5rem;
 }
-
-
 
 @media (max-width: 600px) {
     header h1 {
@@ -131,7 +123,6 @@ p + p {
 
     #sobre h3 {
         font-size: 15px;
-       
     }
 }
 
@@ -140,7 +131,7 @@ p + p {
     margin-top: 25px !important;
 }
 
-.card h3{
+.card h3 {
     margin-top: 25px;
 }
 
@@ -161,7 +152,6 @@ p + p {
 }
 
 @media (max-width: 600px) {
-
     .card-conteudo {
         flex-direction: column;
         align-items: center;
@@ -177,30 +167,24 @@ p + p {
         width: 100%;
         text-align: left;
     }
-
 }
 
 .reflexao {
     margin: 20px 0;
     border: 1px solid #ddd;
     border-radius: 20px;
-    background-color: #17243a
-
-
+    background-color: #17243a;
 }
 
 .reflexao h2 {
     color: #b8860b;
     padding: 20px;
-  
 }
-
-
 
 .reflexao h3 {
     color: #b8860b !important;
-    margin-top: -50px;
-    padding: 25px;
+    margin-top: 0;
+    padding: 0 25px 25px;
 }
 
 footer {
@@ -219,7 +203,7 @@ footer p:first-child {
     color: #b8860b;
     font-weight: bold;
 }
- 
+
 .voltar-topo {
     display: inline-block;
     background-color: #17243a;
@@ -237,9 +221,3 @@ footer p:first-child {
     background-color: #253650;
     color: white;
 }
-
-
-
-
-
-
